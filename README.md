@@ -32,7 +32,7 @@ Time, date, date-time, month, year and range pickers for Filament that look like
 
 ## Requirements
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Filament `^5.0` on Laravel 12 or 13
 
 ## Installation
@@ -568,7 +568,7 @@ composer install
 composer test
 ```
 
-The suite runs on Testbench with the real Filament stack, against PHP 8.2–8.4 on Laravel 12 and 13: every picker's stored shape and bounds, and the ranges on an Eloquent record, in a JSON column, inside a relationship repeater and on plain Livewire state.
+The suite runs on Testbench with the real Filament stack, against PHP 8.3 and 8.4 on Laravel 12 and 13: every picker's stored shape and bounds, and the ranges on an Eloquent record, in a JSON column, inside a relationship repeater and on plain Livewire state.
 
 ## Need something custom?
 
